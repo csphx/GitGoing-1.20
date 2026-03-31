@@ -1,107 +1,51 @@
-# GitGoing 🏃🏽‍♀️💨
-GitGoing is a beginner-friendly project focused on tracking progress and learning how to use git and GitHub.
+# GitGoing (Branch ggb_01)
 
-## Getting Started 🛠️
+### Acknowledgement
+This project is a fork of the original **GitGoing** application developed by [LadyKerr](https://github.com/LadyKerr/GitGoing). 
 
-1. You will need to have git installed on your local machine. You can download it [here](https://git-scm.com/downloads).
+The `ggb_01` branch improves the basic functionality of the original program by adding administrative tools and visual refinements to make task management more usable.
 
-2. Once you have git installed, you will need to configure git. You can do this by running the following commands in your terminal.
+This version is the result of a collaborative development process between the maintainer and Google Gemini. Through multiple joint sessions over several days, this partnership enabled a level of technical sophistication in the code that would not have been possible for the maintainer to achieve alone without the help of Google Gemini.
 
-```bash
-git config --global user.name "Your Name"
-git config --global user.email "Your Email"
-```
+---
 
-3. Fork the repository by clicking the "Fork" button in the upper right corner of the repository page. 
+### Key Improvements in this Branch
 
-> 💡 This will create a copy of the repository in your GitHub account.
+* **Inline Task Editing**: You can now correct or update any task by double-clicking the text. This turns the task into an editable field, allowing for quick changes without needing to delete and recreate items.
 
+* **Persistent Search & Filtering**: A real-time search bar and filter buttons (All, Active, Completed) help you find specific tasks instantly. The "Visible Tasks" counter automatically updates as you search or filter.
 
-4. Then, clone the forked repository to your local machine.
-    
-```bash
-    git clone https://github.com/YourHandle/GitGoing.git
- ```
+* **Session Memory**: The application remembers your entire list, which tasks are checked off, and even your preferred color theme. Your data remains intact even after closing the browser or restarting your computer.
 
+* **Automatic Timestamps**: Every time you add, edit, or delete a task, the app records the exact time. The "Last Saved" indicator ensures you know your latest changes are secure.
 
-# Practice the git flow by following the steps below 🚀
+* **Deep Obsidian Theme**: A high-contrast dark mode is included, featuring a smooth, one-second fade transition to make the interface easier on the eyes during long sessions.
 
-### Step 1: Create a new branch and switch to new branch
+---
 
-Create a new branch using the following command:
+### How to Use GitGoing
 
-```bash
-git checkout -b <your-new-branch-name>
-```
+1.  **Adding Tasks**: Type your task in the top box and press **Enter** or click **Add**.
 
-Once you create your new branch, you will be switched to that branch with the following command:
+2.  **Editing**: Double-click the text of any existing task to change it. Press **Enter** to save the new text or **Escape** to cancel the edit.
 
-```bash
-git switch <your-new-branch-name>
-```
+3.  **Completing**: Click once on the task text to mark it as done. A green checkmark will appear to signify completion.
 
-### Step 2: Make changes
+4.  **Organizing**: Use the **Search** bar to find specific words, or use the **Filter** buttons to focus only on your remaining "Active" work.
 
-You can add a new file, edit an existing file, or delete a file.
-To keep things simple, let's edit the `index.html` file by changing the name to "GitGoing-YourLastName" on line 10.
+5.  **Theme Switching**: Use the button at the top right to toggle between Light and Dark modes. The app will remember your choice for next time.
 
-### Step 3: Stage your changes
+---
 
-Once you update the name, stage your changes using the following command:
+### System Compatibility
 
-```bash
-git add .
-```
+This application is built using standard web technologies and does not require any special software, databases, or Python environments to run.
 
-Or, you can stage the individual file you changed by using the following command:
+* **Optimal Performance**: Tested on **Debian Linux** using **Firefox** and **Chromium**.
 
-```bash
-git add index.html
-```
+* **Portability**: As a self-contained project, it works on any modern operating system (Windows, macOS, Linux) and mobile device by simply opening the `index.html` file.
 
-### Step 4: Commit your changes
-
-Commit your changes using the following command:
-
-```bash
-git commit -m "Your commit message"
-```
-
-### Step 5: Push your changes
-
-Push your changes to the remote repository using the following command:
-
-```bash
-git push origin <your-branch-name>
-```
-
-### Step 6: Create a pull request
-
-Create a pull request on GitHub.
-
-### Step 7: Review and merge your pull request
-
-Review and merge your pull request on GitHub.
-
-### Step 8: Delete your branch
-
-Delete your branch using the following command:
-
-```bash
-git branch -d <your-branch-name>
-```
-
-## Learning Resources:
-- [Git Cheatsheet ↗](https://education.github.com/git-cheat-sheet-education.pdf)
-- [Introduction to Git and GitHub ↗](https://github.com/skills/introduction-to-github)
-- [GitHub Skills Courses ↗](https://skills.github.com/)
-- [GitHub Foundations Certificate ↗](https://learn.microsoft.com/en-us/collections/o1njfe825p602p)
+---
+*Maintained by Stanley C. Kitching* *Current Status: Version 1.2 (Stable)*
 
 
-## Contributing
-
-Pull requests are welcome. For major changes, please open an issue first to discuss what you would like to change.
-
-## License
-
-[MIT](https://choosealicense.com/licenses/mit/)

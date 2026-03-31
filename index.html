@@ -2,15 +2,54 @@
 <html>
 
 <head>
-    <link rel="stylesheet" type="text/css" href="styles.css">
+    <title>GitGoing Branch ggb_01</title>
+
+    <meta name="Edit_By"   content="Stanley C. Kitching" />
+    <meta name="Edit_Date" content="2026-03-12" />
+
+    <meta charset="UTF-8">
+
+    <link rel="stylesheet" type="text/css" href="style.css">
+
 </head>
 
 <body>
+
     <div class="todo-container">
-        <h1>Git Going</h1>
+
+        <h1>Git Going - 1.20</h1>
+
+        <div class="header-actions">
+
+          <button id="theme-toggle" onclick="toggleDarkMode()">🌙 Dark Mode</button>
+
+       </div>
+
         <input type="text" id="todo-input" placeholder="Add a task">
+
         <button id="add-todo">Add</button>
+
+        <p id="task-count">Tasks: 0</p>
+
+        <p id="last-updated">Last Saved :  Never</p>
+
+        <input type="text" id="todo-search" placeholder="Search tasks..." onkeyup="searchTasks()">
+
+        <div class="filters">
+          <button onclick="filterTasks( 'all'       )" >All</button>
+          <button onclick="filterTasks( 'active'    )" >Active</button>
+          <button onclick="filterTasks( 'completed' )" >Completed</button>
+       </div>
+
         <ul id="todo-list"></ul>
+
+        <button id="clear-all" style="margin-top: 20px;">Clear All Tasks</button>
+
     </div>
+
     <script src="script.js"></script>
+
 </body>
+</html>
+
+
